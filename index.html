@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Psychologische Praxis Boppard</title>
+    <meta
+      name="description"
+      content="Moderne psychologische Begleitung in Boppard – mit Herz, Klarheit und wissenschaftlicher Tiefe."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Cormorant+Garamond:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="gradient-orb orb-1" aria-hidden="true"></div>
+    <div class="gradient-orb orb-2" aria-hidden="true"></div>
+
+    <header class="site-header glass">
+      <a class="brand" href="#top">Praxis • Boppard</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="site-nav">Menü</button>
+      <nav id="site-nav">
+        <a href="#about">Über mich</a>
+        <a href="#services">Angebot</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <p class="eyebrow reveal">Ganzheitliche Psychologie</p>
+        <h1 class="reveal delay-1">
+          Ein sicherer Raum für
+          <span>Veränderung, Leichtigkeit & innere Stärke.</span>
+        </h1>
+        <p class="lead reveal delay-2">
+          In meiner Praxis in Boppard begleite ich Menschen dabei, alte Muster zu
+          verstehen, Belastung zu lösen und neue Perspektiven zu entwickeln.
+        </p>
+        <div class="hero-actions reveal delay-3">
+          <a class="btn btn-primary" href="#contact">Erstgespräch anfragen</a>
+          <a class="btn btn-secondary" href="#services">Angebot entdecken</a>
+        </div>
+      </section>
+
+      <section id="about" class="section card card-about reveal-on-scroll">
+        <div>
+          <p class="eyebrow">Über mich</p>
+          <h2>Psychologische Begleitung mit Tiefe und Wärme.</h2>
+          <p>
+            Mein Ansatz verbindet wissenschaftlich fundierte Psychologie mit einem
+            klaren Blick auf deine individuelle Lebensrealität. Ob Krisen,
+            Erschöpfung oder persönliche Neuorientierung – wir arbeiten gemeinsam
+            in deinem Tempo.
+          </p>
+        </div>
+        <ul class="stats">
+          <li><strong>15+</strong><span>Jahre Erfahrung</span></li>
+          <li><strong>1:1</strong><span>Individuelle Sitzungen</span></li>
+          <li><strong>100%</strong><span>Wertschätzender Rahmen</span></li>
+        </ul>
+      </section>
+
+      <section id="services" class="section">
+        <p class="eyebrow center reveal-on-scroll">Angebot</p>
+        <h2 class="center reveal-on-scroll">Wobei ich dich unterstützen kann</h2>
+        <div class="service-grid">
+          <article class="service-card reveal-on-scroll">
+            <h3>Stress & Erschöpfung</h3>
+            <p>
+              Neue Strategien für mehr Energie, mentale Klarheit und emotionale
+              Stabilität im Alltag.
+            </p>
+          </article>
+          <article class="service-card reveal-on-scroll">
+            <h3>Ängste & Selbstzweifel</h3>
+            <p>
+              Gedankenmuster verstehen, Selbstvertrauen aufbauen und innere Ruhe
+              Schritt für Schritt zurückgewinnen.
+            </p>
+          </article>
+          <article class="service-card reveal-on-scroll">
+            <h3>Lebensübergänge</h3>
+            <p>
+              Unterstützung in Phasen von Trennung, Neuorientierung oder wichtigen
+              Entscheidungen.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section quote reveal-on-scroll">
+        <p>
+          „Nicht weil es schwer ist, wagen wir es nicht.
+          <span>Sondern weil wir es nicht wagen, ist es schwer.“</span>
+        </p>
+      </section>
+
+      <section id="contact" class="section card contact reveal-on-scroll">
+        <div>
+          <p class="eyebrow">Kontakt</p>
+          <h2>Lass uns unverbindlich sprechen.</h2>
+          <p>
+            Schreibe mir gerne eine Nachricht. Ich melde mich zeitnah für ein
+            erstes Kennenlernen.
+          </p>
+        </div>
+        <form class="contact-form" onsubmit="event.preventDefault()">
+          <label>
+            Name
+            <input type="text" placeholder="Dein Name" required />
+          </label>
+          <label>
+            E-Mail
+            <input type="email" placeholder="deine@email.de" required />
+          </label>
+          <label>
+            Nachricht
+            <textarea rows="4" placeholder="Worum geht es dir gerade?"></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Nachricht senden</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Psychologische Praxis Boppard · Alle Rechte vorbehalten.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
